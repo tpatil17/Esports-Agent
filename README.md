@@ -179,3 +179,6 @@ The Liquipedia API allows **60 requests per hour**. The server enforces a 65-sec
 | `LIQUIPEDIA_API_KEY` | Yes | Liquipedia API key for authenticated requests |
 | `MCP_API_KEY` | Yes (SSE/cloud mode) | Bearer token clients must send in the `Authorization` header |
 | `PORT` | No | Port to listen on in SSE mode (default: `8080`) |
+
+## Agent Evaluation
+The file main.ipynb contains a detail evaluation of the esports-agent. The agent is evaluated on 50 human generated Valorant tournament related questions and the answers are evaluated against ground truth answers using an LLM as a judge
