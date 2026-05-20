@@ -1,0 +1,9 @@
+.gcloudignore
+.git
+.gitignore
+.mcp.json
+tool_definitions.py
+__pycache__
+*.pyc
+*.pyo
+.env
